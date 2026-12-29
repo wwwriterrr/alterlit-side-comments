@@ -28,3 +28,9 @@ npm run build    # dist/side_comments.js, dist/side_comments.css → /assets/sid
 <link rel="stylesheet" href="/assets/side_comments/side_comments.css?v=1">
 <script type="module" src="/assets/side_comments/side_comments.js?v=1"></script>
 ```
+
+## Позиция прокрутки при обновлении
+
+Корень `#alterlit-side-comments` исключён из scroll anchoring (`overflow-anchor: none`).
+Иначе браузер может выбрать комментарий боковой ленты опорой и прокрутить всю страницу
+при вставке новых записей сверху. Удержание позиции основного содержимого остаётся включённым.
